@@ -34,7 +34,7 @@ mythfilldatabase --file --sourceid 4  --xmlfile "$today".sky.xml
 
 so on and so forth.
 
-import the channel sql's
+import the channel sql's (or use the updateDB script to clean up a little)                   
 
 eg..
 
