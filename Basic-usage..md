@@ -10,6 +10,7 @@ sudo make install
 clone the repo 
 
 git clone https://github.com/Saner2oo2/mythtv-skyuk.git              
+copy channels.conf to /etc/ (or elsewhere and edit the updateepg to point to it)                      
 edit the updateepg file
 
 nano updateepg
