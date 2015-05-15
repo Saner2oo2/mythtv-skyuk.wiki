@@ -19,7 +19,7 @@ to update the EPG (duh!) you can set this as a crob job if wanted (read below, r
 
 Restore your backup
 
-** Grrrrrr Redhot TV 17 is missing its EPG data **
+**Grrrrrr Redhot TV 17 is missing its EPG data**
 
 Post in issues, I will try and keep up with it, but a wife and three kids says I cant notice everything.
 
